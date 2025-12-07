@@ -1,0 +1,79 @@
+# Bella Vista Restaurant – Modern Restaurant Website
+
+A fully responsive and elegant restaurant website built using **HTML5** and **CSS3**.
+The design includes a hero section, menu categories with filtering, reservation form, contact section, and a modern responsive navbar.
+
+---
+
+## Features
+
+### ✅ Fully Responsive Design
+
+* Optimized for mobile, tablet, and desktop
+* Responsive navigation with toggle menu
+* Image grids adjusting based on screen size
+
+### ✅ Modern UI/UX
+
+* Elegant typography
+* Smooth color palette with accent colors
+* Shadows, hover effects, and modern layout spacing
+
+### ✅ Sections Included
+
+* **Hero Section** with headline & CTA
+* **About Section** telling Bella Vista’s story
+* **Menu Section** with categories (Appetizers, Mains, Desserts, Drinks)
+* **Reservation Section** with custom form
+* **Contact Section** with icons and form
+* **Footer** with social icons & links
+
+---
+
+## Technologies Used
+
+* **HTML5**
+* **CSS3**
+* **Flexbox & Grid Layout**
+* **Font Awesome Icons**
+* **Unsplash Images**
+
+---
+
+## Project Structure
+
+```
+index.html
+└── Contains all website sections (hero, about, menu, contact, footer)
+```
+
+---
+
+## How to Run the Project
+
+1. Download or clone the repository:
+
+   ```
+   git clone https://github.com/your-username/bella-vista-restaurant.git
+   ```
+2. Open **index.html** in your browser.
+3. Enjoy the live restaurant website!
+
+---
+
+## Preview
+
+You can insert your live preview link (Netlify, GitHub Pages, Vercel…)
+
+Example:
+
+```
+https://your-demo-link.com
+```
+
+---
+
+## Author
+
+* **Your Name**
+* Bella Vista Restaurant Website – 2025
